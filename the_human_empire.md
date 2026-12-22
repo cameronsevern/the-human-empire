@@ -5,23 +5,35 @@
 
 ## Preface
 
-I never paid attention to history in school. It was boring. All they did was make us memorize dates, and I never understood the why.
+About two and a half thousand years ago, a man named Dauma walked into a storehouse in the hills of Persia and asked for enough flour to feed thirty-five people.
 
-It interests me now. Conflicts and wars have shaped the world as we know it, and I imagine that goes all the way back to the beginning of human history. I'm fascinated by empires, how they form and how they fail. I suspect technology has a lot to do with these conflicts, and resources as well. It all makes much more sense to me when I can understand the perspectives of every party involved. I think being driven to war shows that each side believes something so strongly that its people are willing to die for it. There is a war over ideas in there too.
+He showed the storekeeper a document bearing the seal of a governor who was some two and a half thousand kilometres away. The storekeeper gave him the flour.
 
-The idea for this book started with a narrower question: why is Israel so important to America? That question is no longer the focus. What really interests me is the path we took to get here, how the world became so intertwined, and why people are so impassioned by its conflicts.
+It was a remarkable feat on the part of the governor. He had fed thirty-five people on the far side of a mountain range without leaving home.
 
-I am not a soldier, a military person, or a historian. I'm a scientist and technologist who is curious how we got here, and I want to hear the story from the beginning. I want to understand why we got into these conflicts and what drives people. I want to understand how philosophy, science, technology, and human civilization evolved together.
+It had taken the Persians several wars to put him in a position to do it. Even then, somebody had to keep the road open and persuade the farmers along it that the king was entitled to a share of their harvest. Where persuasion failed, the king had soldiers. The soldiers, too, had to eat.
 
-This book is my way of understanding all of human history through a lens I personally care about. In some ways it is a retrospective on humanity, written at a time when many people are concerned that we are near our end. The rise and fall of empires is a key part of the story. Then it zooms out to look at the rise of humans as a whole and what our eventual downfall could look like. That is the human empire.
+Now imagine arriving hungry in a country whose language you do not speak. You walk into a shop, pick up a loaf of bread and tap a card against a machine. The shopkeeper lets you walk out with the bread.
 
-I wrote it for myself first, and I have made it free to read. After this preface I step out of the way, and the history is told without me as narrator.
+Whose empire are you in?
 
-This book was written with AI. I see AI as one of the many technologies that have caused great change in human civilization. One thing it allows is a book like this, made by one person, with a level of rigor, depth, breadth, and scope that was not possible before. The story of AI is the story of humans, and here AI is used to tell that story.
+The bank that issued the card may be in one country, the shop in a second and the farm that grew the wheat in a third. The three governments may be on very bad terms. Yet the shopkeeper is willing to take your bank's word that he will be paid.
+
+For most of human history, almost everybody a person depended on had a familiar face. Today it would take a lifetime to meet the people who keep any one of us alive.
+
+For thousands of years, emperors brought strangers together by conquest. They built roads to move their armies and found merchants using them. Long after the armies had gone, the merchants were still there.
+
+In time the roads joined up. A single species came to live off the produce of the whole Earth, and acquired the power to alter even the air it breathed. Call it the human empire. It has no emperor. It also has no neighbours.
+
+It took us thousands of years to become so dependent on one another, and scarcely a lifetime to acquire the means of bringing it all to an end. Are we near the end of that story, or still at the beginning?
+
+To find out, we had better begin with the animal itself.
+
+*Artificial intelligence was used in researching and writing this book. Selected source notes are available on the book's website.*
 
 ## The vision
 
-**What the book is.** A single history of humanity from the first hearths to the present, told through the rise and fall of empires. It ends by treating humanity itself as an empire and asking how that one might end.
+**What the book is.** A single history of humanity from the first hearths to the present, told through the rise and fall of empires. It ends by asking whether humanity itself is an empire nearing its end or one just taking shape.
 
 **What it explains.** Three things, in every period:
 
@@ -31,7 +43,7 @@ This book was written with AI. I see AI as one of the many technologies that hav
 
 **Who it is for.** A curious reader with no background in history and some comfort with science and technology. Every historical term is explained when it first appears. Mechanisms, whether of a steam engine or a tax system, are explained clearly enough that the reader could explain them to someone else.
 
-**How it is told.** As a story, by a confident narrator who states ideas plainly and shows each with one vivid example. There is no "I" after the preface, and "we" means humans in general. The style sheet (`style.md`) sets the voice. Every chapter sets out to answer one question, whether or not its title asks it. The order is roughly chronological and steps out of sequence where that makes the story clearer. Every conflict is told from the position of each party involved, including the people who had no say in it.
+**How it is told.** As a story, by a confident narrator who states ideas plainly and shows each with one vivid example. The narrator uses no "I", and "we" means humans in general. The style sheet (`style.md`) sets the voice. Every chapter sets out to answer one question, whether or not its title asks it. The order is roughly chronological and steps out of sequence where that makes the story clearer. Every conflict is told from the position of each party involved, including the people who had no say in it.
 
 **What it shows.** Maps wherever the argument depends on where something was, diagrams wherever it depends on how something worked, and pictures of the surviving evidence. Images are a normal part of every chapter.
 
@@ -43,7 +55,7 @@ This book was written with AI. I see AI as one of the many technologies that hav
 
 **Thesis.** Each jump in the scale of human cooperation was made possible by a technology, held together by an idea, and paid for by people who had no say in it. That is now true at the scale of the planet.
 
-**The running dispute.** Do resources and technology drive history, or do ideas? The preface suspects both. Each chapter supplies evidence, and the final chapter weighs it.
+**The running dispute.** Do resources and technology drive history, or do ideas? Each chapter supplies evidence, and the final chapter weighs it. The preface introduces the problem through the cost of feeding travellers on the Persian royal road.
 
 **The title.** "The human empire" has two meanings. It means the empires humans built, whose rise and fall fill Parts II through VII. It also means humanity as a single expanding power, introduced in Part I and examined in Part VIII with the questions asked of every empire before it.
 
@@ -70,7 +82,7 @@ These run through the whole book. Each chapter takes up the ones its subject rai
 4. Which **ideas** made sacrifice meaningful?
 5. Who held **power** over the decision?
 6. What sustained the arrangement, and when did its **stability** give way?
-7. **Why did they fight?** The preface proposes that people go to war for beliefs they would die for. Each war chapter tests that against the alternatives: pay, loot, loyalty to kin, compulsion, or the lack of any other choice.
+7. **Why did they fight?** One possibility is that people go to war for beliefs they would die for. Each war chapter tests that against the alternatives: pay, loot, loyalty to kin, compulsion, or the lack of any other choice.
 8. **What did people know?** What could they explain about nature at the time, and who was allowed to say what was true?
 
 ## The chapters
@@ -78,6 +90,8 @@ These run through the whole book. Each chapter takes up the ones its subject rai
 Each chapter has a brief and a *working answer*. The working answer is the hypothesis the chapter starts from, and the finished chapter says whether it held. This list tracks what the book must say. The order, the titles and where one chapter ends and the next begins are settled as the chapters are written, so the list will drift from the finished book and is brought back into line from time to time. Five indexes after the chapter list show where each technology, conflict, empire, and idea is covered, and where each running thread is picked up. The entry numbers below are the plan's own and no longer match the chapter numbers in `chapters/`; four entries added later carry a letter (27a to 27c, 33a).
 
 ---
+
+The chapter briefs below preserve the original planning numbers. See [the current contents](contents.md) for the reading order and titles of the finished chapters.
 
 ## Part I — Origins
 *Scale: the band and its neighbors.*
@@ -457,7 +471,7 @@ Begin in 1900 with foreign armies in Beijing after an uprising against foreigner
 ### 61. Can you win without killing?
 Begin with Gandhi's march to the sea to make salt in defiance of a British tax. Explain his method: break an unjust law openly, accept the punishment, and make the ruler's violence visible to everyone watching. Trace where it came from, in Hindu and Jain teaching on doing no harm, in writers he read abroad, and in his years organizing Indians in South Africa. Go back to the massacre at Amritsar in 1919 and follow the Indian National Congress as it became a mass movement. Include those who disagreed: revolutionaries who chose the bomb and the pistol, the leader who raised an army with Japanese help, Ambedkar, born among the people ranked below all four orders of chapter 12, who argued that independence would change little without an end to caste, and Jinnah, who feared what Hindu majority rule would mean for Muslims. Ask when the method worked and when it failed.
 
-*Working answer:* These movements show people prepared to die for a belief and not to kill for it, which tests the preface's idea from an unexpected side. The method worked against a government that depended on Indian cooperation and cared how it looked to the world. How much independence owed to it, and how much to Britain's exhaustion after the Second World War, is debated.
+*Working answer:* These movements show people prepared to die for a belief and not to kill for it, which tests the idea from an unexpected side. The method worked against a government that depended on Indian cooperation and cared how it looked to the world. How much independence owed to it, and how much to Britain's exhaustion after the Second World War, is debated.
 
 ### 62. Why did the money stop?
 Begin with a crowd outside a closed bank in 1931. Explain the gold standard, under which a currency was a promise to pay gold, and the loop of debts left by the war: American loans to Germany, German payments to Britain and France, and their repayments to America. Follow the crash of 1929, the bank failures, the tariffs, and the collapse of trade, until roughly one worker in four was unemployed in the United States and Germany. Explain the argument of John Maynard Keynes that an economy can settle into mass unemployment and that a government must then spend. Follow the American New Deal, and show why Soviet planning and fascist promises of work looked attractive at that moment. Follow the idea forward to the welfare states built after 1945. Ask what a farmer, a banker, an unemployed worker, and a finance minister each thought was happening.
@@ -581,7 +595,7 @@ Begin in Myanmar in 2017, where hatred of the Rohingya minority spread through a
 
 ---
 
-## Part VIII — Decline
+## Part VIII — A New Empire
 *Scale: the species and the planet. The book's questions are now asked of humanity as a whole.*
 
 ### 85. What does the empire run on?
@@ -605,7 +619,7 @@ Follow one AI system backward from a decision affecting a person to its training
 *Working answer:* The story of AI is the story of humans. It depends on concentrated chips, energy, data, and human labor, like every powerful technology before it, and the oldest question about records still applies: who can read them and who can contest them.
 
 ### 89. How do empires end, and is this one different?
-Return to the endings already told: the Bronze Age palaces, Persia, Qin, the Roman West, the Maya cities, the Mexica and the Inca, the Zunghars, the Mughals, Spanish rule in the Americas, the Qing and Ottoman empires, the European colonial empires, the Soviet Union. Sort what failed in each case, whether revenue, legitimacy, ecology, or outside shock, and what survived. Weigh the running dispute between material causes and ideas on the evidence of the whole book, and give a verdict on the preface's proposal that people fight for what they believe, including what the non-violent movements of chapters 61 and 72 show. Then ask what is different about a system with no outside, and what a downfall of the human empire could look like. Mark clearly where evidence ends and speculation begins.
+Return to the endings already told: the Bronze Age palaces, Persia, Qin, the Roman West, the Maya cities, the Mexica and the Inca, the Zunghars, the Mughals, Spanish rule in the Americas, the Qing and Ottoman empires, the European colonial empires, the Soviet Union. Sort what failed in each case, whether revenue, legitimacy, ecology, or outside shock, and what survived. Weigh the running dispute between material causes and ideas on the evidence of the whole book, and give a verdict on the proposal that people fight for what they believe, including what the non-violent movements of chapters 61 and 72 show. Then ask what is different about a system with no outside, and what a downfall of the human empire could look like. Mark clearly where evidence ends and speculation begins.
 
 *Working answer:* Earlier empires ended as governments while their peoples, languages, and techniques carried on, often under a successor. A planetary system has no neighbor to absorb its failure, and no previous empire could see its own position as clearly as this one can.
 
@@ -613,7 +627,7 @@ Return to the endings already told: the Bronze Age palaces, Persia, Qin, the Rom
 
 ## Index of technologies
 
-Each is explained at the level of mechanism in the chapter listed.
+The indexes below refer to the original 89 planning briefs. See [the current contents](contents.md) for the published chapter numbers.
 
 | Technology | Chapter |
 |---|---|

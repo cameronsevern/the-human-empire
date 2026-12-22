@@ -1,8 +1,8 @@
 # 112. What did the pandemic show us?
 
-*The world, from 2019 to 2023*
+*The world, from 2019 to 2025*
 
-It showed how tightly the world is now joined, and whom each society protects. A virus that appeared in one Chinese city reached every inhabited continent in weeks, carried by air travellers. The same connections allowed scientists who had never met to design a vaccine within days, and to test it and manufacture it within a year, which had never been done for a new disease. Before the pandemic was over, more than twenty million people had died.
+It showed how tightly the world is now joined, and whom each society protects. A virus that appeared in one Chinese city reached every inhabited continent in weeks, carried by air travellers. The same connections allowed scientists who had never met to design a vaccine within days, and to test it and manufacture it within a year, which had never been done for a new disease. One estimate puts the death toll from all causes from January 2020 to May 2023 at twenty-three million above what we would ordinarily expect.
 
 On the morning of Saturday, 11 January 2020, a virologist in Shanghai named Zhang Yongzhen was sitting in an aircraft waiting to take off for Beijing when his telephone rang. The caller was a colleague in Australia. Six days earlier Zhang's laboratory had worked out the complete genetic code of a new virus, taken from a patient with pneumonia in the city of Wuhan. He had reported it to the authorities, who had issued an order forbidding laboratories to publish anything about the outbreak. His colleague was begging him to release it anyway.
 

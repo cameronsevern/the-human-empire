@@ -2,8 +2,6 @@
 
 *The United States and Japan, from 1938 to 1945*
 
-America dropped the bomb to end the war without having to invade Japan, and because, by the summer of 1945, stopping would have taken a decision that nobody in authority was willing to make. The weapon had been built out of fear that Hitler would have one first. When it was ready Germany had surrendered, and Japan had not. Cities were being burned from the air every week, and the new bomb looked to the men in charge like a larger version of something that they were already doing.
-
 On the morning of 6 August 1945, a young engineer named Yamaguchi Tsutomu was walking to a shipyard in the Japanese city of Hiroshima. He was twenty-nine, a designer of oil tankers, and he had been there for three months on business for his company. It was his last day. He was about to go home to his wife and baby son in Nagasaki, three hundred kilometres to the south-west.
 
 At a quarter past eight he heard an aircraft and looked up. He saw a single bomber, very high, and two small parachutes. Then the sky filled with a white light, like a huge flash of burning magnesium, and he threw himself into a ditch. The blast picked him up and dropped him in a potato field. When he came to, it was dark, although it was morning, and his face and arms were badly burned. A pillar of dust and fire in the shape of a mushroom was climbing over the city.
@@ -175,7 +173,7 @@ At noon on 15 August the people of Japan stood by their radios and heard, for th
 ![A Japanese general in uniform bending over a table covered in documents to sign, while American officers stand beside him and a crowd of Allied officers watches](images/surrender_umezu.jpg)
 *General Umezu Yoshijiro signing the instrument of surrender for the Japanese army on the battleship Missouri in Tokyo Bay, 2 September 1945. Photo: unknown, public domain.*
 
-Whether it was the bomb or the Soviet attack that ended the war has been argued ever since. The emperor named the bomb when he spoke to his people, and two days later, in a message to his soldiers, he named the Soviet Union and did not mention the bomb. It took both.
+Whether it was the bomb or the Soviet attack that ended the war has been argued ever since. The emperor named the bomb when he spoke to his people, and two days later, in a message to his soldiers, he named the Soviet Union and did not mention the bomb.
 
 What can be said is that the war ended in a week, without an invasion, and that every week it lasted, people were dying across the lands that Japan still held. In northern Vietnam that year, with the rice taken for the army, as many as a million had starved.
 

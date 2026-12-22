@@ -141,7 +141,7 @@ The promise of doing without middlemen also proved hard to keep. In 2022 one of 
 
 ## Switched off
 
-A system that records every payment gives great power to whoever holds the records. That power is seldom noticed until it is used.
+Think back to the clerk who recorded a delivery of barley on a lump of clay. A man who had delivered his share wanted the clerk to make an entry. A man who has just tapped his card in a shop wants much the same thing. What happens if the clerk has orders to refuse?
 
 In February 2022 lorry drivers protesting against vaccination rules blocked the centre of the Canadian capital for three weeks. The government invoked an emergency law and ordered the banks to freeze the accounts of people connected with the protest, without going to a court. About two hundred and eighty accounts and cards were frozen, and their holders could not touch their own money.
 

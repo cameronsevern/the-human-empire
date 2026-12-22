@@ -163,7 +163,7 @@ For centuries, books of that kind had told princes to be just, merciful and piou
 
 In 1527 an army belonging to the king of Spain, who was also emperor in Germany, unpaid and out of control, broke into Rome and looted it for months. The great age of the Italian cities was over. By then, however, the movement had crossed the Alps in the luggage of scholars, artists and invading soldiers, and the rest of Europe was learning Greek and drawing in perspective.
 
-Rome was left with a building site. Back in 1506 the pope had decided to pull down the church of Saint Peter, which had stood since the time of Constantine, and to replace it with the largest church in the world. Michelangelo, in old age, designed its dome, with Brunelleschi's in mind. The building took a hundred and twenty years. To pay for it, the popes sent salesmen north into Germany with printed certificates that promised the buyer a shorter stay in purgatory.
+Rome was left with a building site. Back in 1506 the pope had decided to pull down the church of Saint Peter, which had stood since the time of Constantine, and to replace it with the largest church in the world. Michelangelo, in old age, designed its dome, with Brunelleschi's in mind. The building took a hundred and twenty years.
 
 
 ![The ribbed stone dome of Saint Peter's in Rome topped by a small lantern, a gold ball and a cross, against a blue sky](images/st_peters_dome.jpg)

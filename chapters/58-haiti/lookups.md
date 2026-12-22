@@ -75,4 +75,4 @@ Checked against web sources (Wikipedia pages for the revolution, Toussaint, Sain
 | 69 | 150 million francs; recognition in return | correct [fetched] | same | Ordinance of 17 April 1825. |
 | 70 | Sum "about ten times the government's yearly income" | wrong [fetched] | same | First annual instalment of 30 million francs was six times Haiti's yearly revenue, so the 150 million was about thirty times. Replace with: "many times the government's yearly income" or "the first of its five yearly payments was six times the government's income". |
 | 71 | To pay the first instalment Haiti borrowed from a Paris bank | correct [fetched] | same | Loan via Ternaux Gandolphe, bonds sold by a Laffitte consortium. |
-| 72 | Amount later reduced; last payment tied to the debt made in 1947 | correct [fetched] | same | 1838: cut to 90 million francs over 30 years; last remittance to National City Bank, 1947. |
+| 72 | Last payment on the indemnity in 1878 and final interest and fees on the original loan in 1888 | revised | [Payment history](https://github.com/nytimes/haiti-debt) | The later 1947 payment to National City Bank belongs to a different loan. |

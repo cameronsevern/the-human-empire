@@ -124,6 +124,8 @@ From then on, for two and a half centuries, one or two large ships left Acapulco
 ![A round blue-and-white porcelain dish painted with deer and plants inside a border of panels](images/kraak_dish.jpg)
 *A blue-and-white kraak dish from Jingdezhen, China, made about 1580 to 1600, the kind of porcelain that Chinese merchants sold for silver. Photo: Faqscl, CC BY-SA 4.0.*
 
+Follow one of those coins ashore at Manila. The king of Spain could tell the captain when to sail and how much silver he might carry. Once the coin was in the pocket of a merchant from Fujian, its journey depended on what a silk weaver in China would take for his work and what the Chinese tax collector would accept from the weaver.
+
 The profits were too large for the law to hold back. A merchant in Mexico City who sent ten thousand pesos on the galleon could expect to double his money when the silk came back, or better. The king's officials in Seville hated the trade, since it carried American silver straight to Asia without passing through Spain, and they set a legal limit on it. The merchants shipped several times the limit and bribed the inspectors. In some years, as much silver crossed the Pacific as crossed the Atlantic.
 
 A single metal now tied four continents together. Villagers in the Andes dug it out. Africans, bought with goods that the silver had paid for, worked beside them in the mints and the lowland plantations. It paid German and Italian soldiers to fight in the Netherlands, and in China it paid a farmer's taxes and a weaver's wage. A bar cast in the Andes might be spent, a few years later, in a market on the south coast of China.

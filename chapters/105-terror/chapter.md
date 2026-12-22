@@ -2,7 +2,7 @@
 
 *The United States and the Middle East, from 2001 to 2025*
 
-Nineteen men armed with knives killed three thousand people in a single morning, and the most powerful country in the world answered with twenty years of war. It overthrew two governments, one that had sheltered the attackers and one that had not, and in neither place could it build the country that it had promised. Each war left behind something that fed the next.
+Nineteen men armed with knives killed three thousand people in a single morning, and the most powerful country in the world answered with twenty years of war. It overthrew two governments, one that had sheltered the attackers and one that had not, and in neither place could it build the country that it had promised.
 
 The morning of Tuesday, 11 September 2001, was cloudless along the whole east coast of the United States. At fourteen minutes to nine an airliner flying far too low came down the length of Manhattan and struck the north tower of the World Trade Center between the ninety-third and ninety-ninth floors. People in the streets assumed a terrible accident.
 
@@ -171,11 +171,11 @@ At the airport, thousands of Afghans who had worked for the foreigners ran along
 ![A long line of Afghan men, women and children with suitcases and bags waiting on the airfield at Kabul beside a grey C-17 transport aircraft, at dusk, with mountains behind](images/kabul.jpg)
 *Afghans waiting to board an American Air Force C-17 transport aircraft at Hamid Karzai International Airport in Kabul, 23 August 2021. Photo: Sgt. Isaiah Campbell, U.S. Marine Corps, public domain.*
 
-## 7 October
+## Back to Gaza
 
-The conflict between Israelis and Palestinians had seemed, to many governments, to have been put aside. On the morning of 7 October 2023 it returned.
+In the autumn of 2023, two years after the Americans left Kabul, Hamas still ruled Gaza. We left it there in 2007, when it took the strip from its Palestinian rivals. To understand the war that broke out there that autumn we have to go back further than 11 September, to the refugees of 1948 and the occupation that began in 1967.
 
-Several thousand fighters of Hamas broke through the fence around Gaza at dawn. They overran army posts, farming villages and an all-night music festival, and killed about twelve hundred people, most of them civilians, in their homes, in cars and in the fields. They took two hundred and fifty-one hostages back into Gaza, among them small children and the very old. For Israelis it was the deadliest day in the history of their state, and the worst for Jews anywhere since the Holocaust.
+At dawn on 7 October 2023 several thousand fighters of Hamas broke through the fence around Gaza. They overran army posts, farming villages and an all-night music festival, and killed about twelve hundred people, most of them civilians, in their homes, in cars and in the fields. They took two hundred and fifty-one hostages back into Gaza, among them small children and the very old. For Israelis it was the deadliest day in the history of their state, and the worst for Jews anywhere since the Holocaust.
 
 Israel went to war to destroy Hamas. It bombed and then invaded a strip of land forty kilometres long in which more than two million people were shut, with nowhere to flee. Because almost none of them could leave, the war fell on them wherever they went.
 

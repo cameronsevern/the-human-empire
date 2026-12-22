@@ -146,6 +146,12 @@ Some sceptics, finally, think that all three predictions are carried away. On th
 
 Nothing in the record so far settles which of these is right.
 
+It is worth asking how much a man who had seen the first steam engine could have told us about the industrial revolution. He could have told us how much water it would lift out of a mine. He would have had a hard time explaining why, a century later, a child in Manchester would be getting out of bed in the dark to go to work in a cotton mill.
+
+Consider a child doing a sum today. A machine can give her the answer. Suppose it could also sit up with her for an hour, reliably find the step where she went wrong and think up another sum to see whether she had understood it. A private tutor used to be a considerable expense. What happens to a school when every child can afford one?
+
+A good deal depends on what the school does next. It might give each child a tutor and leave the teacher free to spend an hour with the child who needs it most. It might decide that one teacher could now look after three hundred children. The machine would be equally clever in either school.
+
 ## Who decides
 
 For the present, the decisions are being made by the companies. They choose what the systems are trained on, what they will refuse to do, and when they are safe enough to release, and they are racing one another. In a race, every pause for safety is a chance for a rival to pull ahead.

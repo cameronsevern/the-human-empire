@@ -2,7 +2,7 @@
 
 *India, Baghdad and Spain, from about the year 500 to about 1200*
 
-They come from India, by way of Baghdad. Indian astronomers worked out how to write any number with nine signs and a mark for nothing. Scholars writing in Arabic took the method up, built on it, and passed it to Europe along with a great deal else.
+How far could an idea travel once the armies stopped? One that came from India by way of Baghdad reached practically every schoolroom in the world.
 
 Try multiplying forty-seven by twenty-nine in Roman numerals. The sum looks like this: XLVII times XXIX. There is no obvious way to begin. The signs cannot be lined up in columns, because a Roman numeral has no columns. X means ten wherever it stands, V means five, and the number is found by adding and subtracting the signs. A Roman who needed the answer did not work it out in writing at all. He pushed pebbles or counters along the grooves of a board, as people had for thousands of years, and wrote down the result at the end.
 

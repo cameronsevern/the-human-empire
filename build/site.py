@@ -27,7 +27,7 @@ PARTS = [
     (5, "V", "Wealth", (52, 70)),
     (6, "VI", "War", (71, 83)),
     (7, "VII", "Dominion", (84, 109)),
-    (8, "VIII", "Decline", (110, 115)),
+    (8, "VIII", "A New Empire", (110, 115)),
 ]
 
 

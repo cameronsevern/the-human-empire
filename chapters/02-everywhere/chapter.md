@@ -207,7 +207,3 @@ It also happened recently. A man who died in the south of England ten thousand y
 The second result is that the family lost touch with itself. When the ice age ended, the great ice sheets melted and the sea rose by the height of a tall office block. The plain between Siberia and Alaska went under the waves. So did the land that joined Australia to New Guinea, and the land that joined Britain to the rest of Europe.
 
 The people of the Americas were now almost entirely on their own, and they would remain so for more than ten thousand years. So were the people of Australia. Each branch went on inventing and built its own world, and the civilisations that later arose on either side of the oceans knew nothing of each other. When they finally met again, they met as strangers, and the meeting did not go gently.
-
-By the time the ice age ended, about twelve thousand years ago, the Earth had become a different place. A few million people lived on it, in every kind of country from the ice to the rainforest. The giant animals that had fed the first arrivals were gone or going, and there was no empty continent left to walk into.
-
-In a few warm river valleys, people were spending more of their days gathering the seeds of wild grasses, and had started to notice where those grasses grew best.

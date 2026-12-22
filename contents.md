@@ -1,0 +1,146 @@
+# The Human Empire
+
+[Preface](the_human_empire.md#preface)
+
+## Part I — Origins
+
+- [1. What is a human?](chapters/01-what-is-a-human/chapter.md)
+- [2. How did humans end up everywhere?](chapters/02-everywhere/chapter.md)
+- [3. What did early humans believe?](chapters/03-believe/chapter.md)
+- [4. Have humans always fought wars?](chapters/04-war/chapter.md)
+- [5. Why did people start farming?](chapters/05-farming/chapter.md)
+- [6. Why do we pay taxes?](chapters/06-taxes/chapter.md)
+- [7. Why did people obey kings?](chapters/07-kings/chapter.md)
+
+## Part II — Conquest
+
+- [8. What was the first empire?](chapters/08-empire/chapter.md)
+- [9. Who wrote the first laws?](chapters/09-law/chapter.md)
+- [10. Why did it take so long to invent the wheel?](chapters/10-wheel/chapter.md)
+- [11. Why did the Bronze Age end?](chapters/11-bronze/chapter.md)
+- [12. Why were the Assyrians so cruel?](chapters/12-assyria/chapter.md)
+- [13. How did Persia rule so many peoples?](chapters/13-persia/chapter.md)
+- [14. Where did the belief in one God come from?](chapters/14-one-god/chapter.md)
+- [15. Who invented money?](chapters/15-money/chapter.md)
+- [16. Where did the caste system come from?](chapters/16-caste/chapter.md)
+- [17. Why did so many great thinkers live at the same time?](chapters/17-thinkers/chapter.md)
+- [18. Who invented democracy?](chapters/18-democracy/chapter.md)
+- [19. Why is Alexander called the Great?](chapters/19-alexander/chapter.md)
+- [20. Has a conqueror ever been sorry?](chapters/20-ashoka/chapter.md)
+- [21. How did China become one country?](chapters/21-qin/chapter.md)
+- [22. Why was the Great Wall of China built?](chapters/22-wall/chapter.md)
+
+## Part III — Faith
+
+- [23. How did Rome become so powerful?](chapters/23-rome/chapter.md)
+- [24. Why did the Roman Republic fall?](chapters/24-republic/chapter.md)
+- [25. Why did the Roman Empire become Christian?](chapters/25-christianity/chapter.md)
+- [26. Why did people become monks?](chapters/26-monks/chapter.md)
+- [27. Why did the Roman Empire fall?](chapters/27-fall/chapter.md)
+- [28. How did Islam begin?](chapters/28-islam/chapter.md)
+- [29. How did the Arabs conquer an empire so quickly?](chapters/29-conquests/chapter.md)
+- [30. Where do our numbers come from?](chapters/30-numbers/chapter.md)
+- [31. Why do we take exams?](chapters/31-exams/chapter.md)
+- [32. Who invented gunpowder?](chapters/32-gunpowder/chapter.md)
+- [33. Who ruled the Indian Ocean?](chapters/33-ocean/chapter.md)
+- [34. Who built the statues on Easter Island?](chapters/34-pacific/chapter.md)
+- [35. Who were the Vikings?](chapters/35-vikings/chapter.md)
+- [36. Why are there so many castles in Europe?](chapters/36-castles/chapter.md)
+- [37. Why did the Crusades happen?](chapters/37-crusades/chapter.md)
+- [38. Who was the richest person in history?](chapters/38-gold/chapter.md)
+- [39. What was America like before Columbus?](chapters/39-americas/chapter.md)
+
+## Part IV — Expansion
+
+- [40. How did the Mongols conquer so much?](chapters/40-mongols/chapter.md)
+- [41. What did the Black Death change?](chapters/41-plague/chapter.md)
+- [42. Why is Constantinople called Istanbul?](chapters/42-constantinople/chapter.md)
+- [43. What was the Renaissance?](chapters/43-renaissance/chapter.md)
+- [44. Why did Columbus sail west?](chapters/44-columbus/chapter.md)
+- [45. Why are there Protestants and Catholics?](chapters/45-reformation/chapter.md)
+- [46. How did a few hundred Spaniards conquer the Aztecs?](chapters/46-aztecs/chapter.md)
+- [47. Why didn't American silver make Spain rich?](chapters/47-silver/chapter.md)
+- [48. Who built the Taj Mahal?](chapters/48-taj/chapter.md)
+- [49. Why did Japan close itself off?](chapters/49-japan/chapter.md)
+- [50. How did Russia get so big?](chapters/50-russia/chapter.md)
+- [51. How did science begin?](chapters/51-science/chapter.md)
+
+## Part V — Wealth
+
+- [52. Why were Africans enslaved in the Americas?](chapters/52-slave-trade/chapter.md)
+- [53. Why do we eat so much sugar?](chapters/53-sugar/chapter.md)
+- [54. How did a company conquer India?](chapters/54-company/chapter.md)
+- [55. Why did the English cut off their king's head?](chapters/55-parliament/chapter.md)
+- [56. Why did the American colonies rebel?](chapters/56-america/chapter.md)
+- [57. Why did the French Revolution turn to terror?](chapters/57-france/chapter.md)
+- [58. How did the slaves of Haiti win their freedom?](chapters/58-haiti/chapter.md)
+- [59. How did Napoleon conquer Europe?](chapters/59-napoleon/chapter.md)
+- [60. Why is Latin America so many countries?](chapters/60-bolivar/chapter.md)
+- [61. Why did the Industrial Revolution begin in Britain?](chapters/61-coal/chapter.md)
+- [62. What did Karl Marx want?](chapters/62-marx/chapter.md)
+- [63. How did the United States get so big?](chapters/63-west/chapter.md)
+- [64. Why did America fight a civil war?](chapters/64-civil-war/chapter.md)
+- [65. Why did China lose the Opium Wars?](chapters/65-opium/chapter.md)
+- [66. How did Japan catch up so fast?](chapters/66-meiji/chapter.md)
+- [67. How did we learn that germs cause disease?](chapters/67-germs/chapter.md)
+- [68. Where did racism come from?](chapters/68-race/chapter.md)
+- [69. How did Europe take over Africa?](chapters/69-africa/chapter.md)
+- [70. When did women get the vote?](chapters/70-vote/chapter.md)
+
+## Part VI — War
+
+- [71. Why did the First World War start?](chapters/71-sarajevo/chapter.md)
+- [72. Why did the First World War last so long?](chapters/72-trenches/chapter.md)
+- [73. Why was there a revolution in Russia?](chapters/73-revolution/chapter.md)
+- [74. Who drew the borders of the Middle East?](chapters/74-mandates/chapter.md)
+- [75. What happened to the last emperor of China?](chapters/75-puyi/chapter.md)
+- [76. How did Gandhi fight an empire without weapons?](chapters/76-gandhi/chapter.md)
+- [77. What caused the Great Depression?](chapters/77-depression/chapter.md)
+- [78. Why did so many people die under Stalin?](chapters/78-stalin/chapter.md)
+- [79. How did Hitler come to power?](chapters/79-hitler/chapter.md)
+- [80. Why did Japan attack Pearl Harbor?](chapters/80-pearl-harbor/chapter.md)
+- [81. How was the Second World War won?](chapters/81-war/chapter.md)
+- [82. How did the Holocaust happen?](chapters/82-holocaust/chapter.md)
+- [83. Why did America drop the atomic bomb?](chapters/83-bomb/chapter.md)
+
+## Part VII — Dominion
+
+[Three paths through Dominion](part-vii.md)
+
+- [84. Why were India and Pakistan divided?](chapters/84-partition/chapter.md)
+- [85. How was Israel created?](chapters/85-israel/chapter.md)
+- [86. Who wrote the rules after the Second World War?](chapters/86-dollar/chapter.md)
+- [87. Why did the European empires give up their colonies?](chapters/87-independence/chapter.md)
+- [88. What was the Cold War?](chapters/88-cold-war/chapter.md)
+- [89. Why did China become communist?](chapters/89-mao/chapter.md)
+- [90. Why is Korea divided?](chapters/90-korea/chapter.md)
+- [91. What was the Cultural Revolution?](chapters/91-cultural-revolution/chapter.md)
+- [92. How close did the world come to nuclear war?](chapters/92-missiles/chapter.md)
+- [93. Why did we go to the Moon?](chapters/93-moon/chapter.md)
+- [94. Why did America lose the war in Vietnam?](chapters/94-vietnam/chapter.md)
+- [95. How did Black Americans win their civil rights?](chapters/95-civil-rights/chapter.md)
+- [96. How did apartheid end?](chapters/96-apartheid/chapter.md)
+- [97. Why does the world fight over oil?](chapters/97-oil/chapter.md)
+- [98. Why did the Israeli and Palestinian peace talks fail?](chapters/98-occupation/chapter.md)
+- [99. Why did Iran have an Islamic revolution?](chapters/99-iran/chapter.md)
+- [100. Why did the Soviet Union collapse?](chapters/100-soviet-collapse/chapter.md)
+- [101. How did China get rich?](chapters/101-china-rise/chapter.md)
+- [102. What caused the financial crisis of 2008?](chapters/102-crash/chapter.md)
+- [103. Why did nobody stop the genocide in Rwanda?](chapters/103-rwanda/chapter.md)
+- [104. Why did Russia invade Ukraine?](chapters/104-ukraine/chapter.md)
+- [105. What did 9/11 change?](chapters/105-terror/chapter.md)
+- [106. Why are some drugs illegal?](chapters/106-drugs/chapter.md)
+- [107. Who invented the internet?](chapters/107-internet/chapter.md)
+- [108. Where does the money go when you tap a card?](chapters/108-payments/chapter.md)
+- [109. Who decides what you see online?](chapters/109-feed/chapter.md)
+
+## Part VIII — A New Empire
+
+[Introduction](part-viii.md)
+
+- [110. How did there get to be eight billion of us?](chapters/110-eight-billion/chapter.md)
+- [111. How do we know the climate is changing?](chapters/111-climate/chapter.md)
+- [112. What did the pandemic show us?](chapters/112-pandemic/chapter.md)
+- [113. Could humanity destroy itself?](chapters/113-survival/chapter.md)
+- [114. What is artificial intelligence?](chapters/114-machines/chapter.md)
+- [115. How do empires end?](chapters/115-endings/chapter.md)

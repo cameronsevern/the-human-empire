@@ -357,15 +357,15 @@
   }
 })
 
-#let preface(body) = page(header: none, footer: none, {
+#let frontpage(title, body) = page(header: none, footer: none, {
   align(center, {
     v(2mm)
-    text(size: 21pt)[Preface]
+    text(size: 19pt, title)
     v(-1mm)
     flourish(width: 34mm)
     v(3mm)
   })
-  // the preface is kept to one page
+  // each introduction is kept to one page
   set text(size: 9.3pt)
   set par(leading: 0.6em, spacing: 0.6em)
   body

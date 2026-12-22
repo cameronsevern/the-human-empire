@@ -2,7 +2,9 @@
 
 *Africa, from 1870 to 1914*
 
-Europe took Africa with three inventions that it had lacked before: a drug against malaria, steamboats that could travel up rivers, and guns that fired hundreds of bullets a minute. For four centuries, fever and African armies had kept Europeans, with few exceptions, on the coast. Once those barriers were gone, the governments of Europe divided almost the whole continent among themselves in about thirty years, each hurrying for fear of being left out.
+What could an African ruler do when a European army arrived on his border? A great deal depended on whether he had time to bring his neighbours to his side and whether he could buy what the invaders had brought with them.
+
+Europeans could now take a drug against malaria, travel upriver in steamboats and bring guns that fired hundreds of bullets a minute. For four centuries, fever and African armies had kept Europeans, with few exceptions, on the coast. Once those barriers were gone, the governments of Europe divided almost the whole continent among themselves in about thirty years, each hurrying for fear of being left out.
 
 On 15 November 1884, the representatives of fourteen governments sat down at a horseshoe-shaped table in the official residence of the German chancellor in Berlin. On the wall behind them hung a large map of Africa. Most of its interior was blank.
 

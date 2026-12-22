@@ -179,7 +179,7 @@ def tool_page(profile):
 spans = []
 part_a, part_b = 0, 10**9
 for f in sorted(glob.glob(os.path.join(ROOT, 'chapters', '[0-9]*-*', 'chapter.md'))):
-    n = int(os.path.basename(os.path.dirname(f))[:2])
+    n = int(os.path.basename(os.path.dirname(f)).split('-')[0])
     lines = open(f).read().split('\n')
     if len(lines) > 2 and lines[2].startswith('*'):
         a, b = years(lines[2].strip('*'))
@@ -190,10 +190,12 @@ for f in sorted(glob.glob(os.path.join(ROOT, 'chapters', '[0-9]*-*', 'chapter.md
 
 body = [f'#import "book.typ": *\n#show: book.with(subtitle: [{inline(subtitle)}], spans: ({", ".join(spans)},), part: (a: {part_a}, b: {part_b}))\n']
 import datetime
-# No preface for now: it will be rewritten before release. book.typ still has preface() for when it returns.
+from frontmatter import opening_pages
 from partcolours import split
 _roman, _title, _colour = split(subtitle)
 body.append(f'#cover("{_roman}", [{inline(_title)}], rgb("{_colour}"))\n#titlepage([{inline(subtitle)}], [Draft of {datetime.date.today():%-d %B %Y}])\n#contents()\n')
+for _, heading, prose in opening_pages(first):
+    body.append(f'#frontpage([{inline(heading)}])[{inline(prose)}]\n')
 for n in range(first, last + 1):
     body.append(chapter(n))
     body.append(tool(n))

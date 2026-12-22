@@ -165,4 +165,4 @@ France found a way to collect compensation as well, and it collected from the fr
 ![A handwritten royal ordinance in French with a large yellow wax seal showing a king on a throne](images/ordonnance_1825.jpg)
 *The ordinance of Charles X of 17 April 1825. Article 2 requires the inhabitants of Saint-Domingue to pay 150 million francs to compensate the former colonists. Document: Archives nationales, France, CC BY 4.0.*
 
-Haiti's president signed. The first instalment alone was about six times the government's yearly income, and to pay it Haiti had to borrow from a bank in Paris. The amount was later reduced, but the loans, and the loans taken out to repay the loans, weighed on the country's budget for more than a century. The last payment connected with them was made in 1947.
+Haiti's president signed. The first instalment alone was about six times the government's yearly income, and to pay it Haiti had to borrow from a bank in Paris. France later agreed to take less. Haiti paid the last of the compensation in 1878. It took another ten years to settle the last of the interest and fees on the money it had borrowed to make the first payment.

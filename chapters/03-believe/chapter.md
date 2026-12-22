@@ -169,12 +169,4 @@ Nor did they have much to work with. They had no pottery and no metal. They had 
 
 That takes a great many hands, far more than one band could supply. People had to come together from across a wide country. They had to be fed while they worked, which meant great hunts and great feasts, and the site is full of the remains of both.
 
-Moreover, they had to agree. There was no king to order them and no pay to tempt them. They quarried, dragged and carved because they believed in the same thing strongly enough to give months of their lives to it.
-
-What they built, at such cost, was not a storehouse or a fort. It was a place for whatever the foxes, the vultures and the stone giants meant.
-
-For a long time, scholars assumed that things happened in a certain order. First people learned to farm. Farming let them settle in villages. Villages grew rich enough to afford priests and temples. Göbekli Tepe turns that order upside down. Here the great shrine came before the farms, raised by people who still hunted for a living.
-
-And it stands in a telling place. Less than a hundred kilometres away is a range of hills where wild wheat still grows. When scientists compared the DNA of einkorn, one of the first wheats ever farmed, with wild einkorn from across the Middle East, the closest match was in those hills.
-
-A crowd of builders has to eat, and wild grain was already part of how this one was fed. The more people who gathered on the ridge, the more it mattered where the wild wheat grew thickest, and whether it could be made to grow thicker still.
+We can only guess what the foxes, the vultures and the stone giants meant to the people who carved them. One thing the pillars tell us about those people is much easier to picture. On the day a pillar was hauled up the hill, a man who took hold of the rope might never have seen the man who took hold of it beside him.

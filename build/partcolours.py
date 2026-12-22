@@ -9,7 +9,7 @@ COLOURS = {
     "V": "#3d5a2a",      # Wealth: green
     "VI": "#3a3a40",     # War: iron
     "VII": "#5a2f55",    # Dominion: purple
-    "VIII": "#5c5148",   # Decline: ash
+    "VIII": "#5c5148",   # A New Empire: ash
 }
 DEFAULT = "#b5523b"
 

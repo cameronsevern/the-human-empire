@@ -1,10 +1,12 @@
-# 86. Why does the world use the American dollar?
+# 86. Who wrote the rules after the Second World War?
 
 *The United States and the world, from 1944 to 1971*
 
-The world uses the dollar because the rules of the world economy were written in 1944, when the United States was the only great power that the war had made richer. It held most of the world's gold, and its factories made half of everything manufactured on Earth. At a conference in the mountains of New Hampshire it tied the currencies of its allies to its own, and in the five years that followed it founded most of the institutions that have managed world affairs ever since.
+On a Sunday evening in August 1971 the president of the United States went on television and broke a promise. For more than a quarter of a century foreign governments had been able to exchange their dollars for American gold. The gold would now stay in America.
 
-In the first three weeks of July 1944, seven hundred and thirty delegates from forty-four countries crowded into a vast white wooden hotel at a place called Bretton Woods. The hotel had been shut for two years and was reopened in a hurry. There were not enough beds, and the hot water ran short. The war was still being fought. The armies that had landed in Normandy the month before were stuck a few miles from the beaches. The delegates were planning the peace before the war had been won.
+An odd thing happened. The world went on using the dollar. How had one country's money become so useful to everybody else that even the country that issued it could break its word and get away with it?
+
+Twenty-seven years earlier, in July 1944, seven hundred and thirty delegates from forty-four countries crowded into a vast white wooden hotel at a place called Bretton Woods. The hotel had been shut for two years and was reopened in a hurry. There were not enough beds, and the hot water ran short. The war was still being fought. The armies that had landed in Normandy the month before were stuck a few miles from the beaches. The delegates were planning the peace before the war had been won.
 
 ![A very large white hotel with red roofs and corner towers, seen across a lawn with rocks](images/hotel.jpg)
 *The Mount Washington Hotel at Bretton Woods, New Hampshire, where the conference of July 1944 was held. Photographer unknown, public domain.*
@@ -54,6 +56,8 @@ The Soviet Union sent delegates, signed, and then declined to join. Most of Asia
 Britain discovered within a year what the new order meant. When the war ended, American aid stopped overnight. Keynes was sent to Washington to ask for a gift, in recognition of what Britain had spent in the common cause. He came back with a loan, at interest, on the condition that Britain open its empire to American trade and allow pounds to be freely exchanged for dollars.
 
 The second condition proved costly. When that was done, in 1947, the holders of pounds rushed to change them, and the reserves drained away in five weeks. Keynes did not see it. He had died in the spring of 1946, worn out by the negotiations. Britain made the last payment on the loan in 2006.
+
+Haiti had once had to borrow in Paris to pay the French for recognising its independence. Britain had just borrowed in Washington on terms that would loosen its hold on its empire. The question Keynes and White had argued over at the hotel was who would set the terms when the next country ran short.
 
 ## Five vetoes
 
@@ -138,7 +142,7 @@ It also contained a flaw. The world needed more dollars every year as trade grew
 ![Line chart of the gold held by the United States at the end of each year from 1938 to 1971, in tonnes. It rises from about thirteen thousand tonnes in 1938 to twenty thousand in 1941, dips to about seventeen thousand eight hundred in 1945, and peaks at about twenty-one thousand eight hundred in 1949. It stays near twenty thousand through the 1950s, then falls steadily from 1958 to about nine thousand one hundred in 1971. The Bretton Woods conference of July 1944 and the end of the exchange of dollars for gold in August 1971 are marked](images/chart_gold.png)
 *The gold held by the United States at the end of each year, 1938 to 1971, in tonnes. Chart: drawn for this book; data from Historical Statistics of the United States, Millennial Edition, table Cj1, the monetary gold stock at $35 an ounce, converted to tonnes.*
 
-On the evening of Sunday, 15 August 1971, President Richard Nixon interrupted the most popular programme on American television to make an announcement. The United States, he said, would suspend temporarily the exchange of dollars for gold. That meant that foreign governments could no longer bring their dollars to Washington and take away gold. The suspension is still in force.
+On the evening of 15 August 1971, Richard Nixon went on television to suspend the exchange of dollars for gold. He said the suspension was temporary. It is still in force.
 
 Many people expected the dollar's reign to end that night. After all, a dollar was now a promise of nothing except another dollar. The world, however, went on using it, and it still does. Oil is priced in dollars, and so is a great part of the goods that cross a border. Central banks keep more than half their reserves in them. Nearly nine in ten exchanges of one currency for another, anywhere on Earth, have the dollar on one side. Everyone uses it because everyone else does, in the way that people go on speaking a language.
 

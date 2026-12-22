@@ -20,6 +20,8 @@ There was a great deal more. There were thick cakes of coloured glass, most of t
 
 When the finds were sorted, they turned out to come from about a dozen different peoples, in lands that lie between the Baltic Sea and tropical Africa. All of it was in one ship of modest size. That cargo is the best single picture there is of a world that had become very rich, and very fragile, in the same way.
 
+No king ruled all the places represented in that hold. Suppose a palace at one end of the voyage burned down. How far beyond the king's borders would people feel the loss of his custom?
+
 ## Nine parts copper, one part tin
 
 The two metals at the bottom of that ship were meant for each other, and the amounts were not an accident.

@@ -116,20 +116,22 @@ Materials explain what was possible in a given place and time. Ideas explain whi
 
 The present world has no single government, and in that sense it is no empire. In another sense, however, it is something that no empire ever was: the whole species joined into a single system.
 
-It has one economy, in which a telephone is designed on one continent with parts from a second and assembled on a third. It has one network of information, and one stock of knowledge. It has one atmosphere, which it is altering, and one supply of the few things, such as advanced chips and the grain of a handful of plains, on which everything else depends. If any one of these fails, the failure travels.
+A telephone can be designed on one continent with parts from a second and assembled on a third. No government rules all three. Yet a factory that closes on one of them can put people out of work on the other two.
 
 ![A flat map of the world on a dark blue background, with the cities of North America, Europe, India and East Asia glowing yellow](images/earth.jpg)
 *The Earth at night, in a composite of satellite images from 2012. The lights are cities. Image: NASA Earth Observatory, public domain.*
 
-Earlier empires, by contrast, all had an outside. Somewhere beyond their borders, life went on as before. When the Roman West fell, the eastern half of the empire carried on for another thousand years, and kept the books. Persia and China barely registered the event.
+When the Roman West fell, the eastern half of the empire carried on for another thousand years, and kept the books. When the palaces of the Bronze Age burned, Egypt staggered on. A refugee might find a home beyond the reach of the disaster. A book lost in one city might survive in another.
 
-The collapse of the Bronze Age had an outside too. When the palaces of the Bronze Age burned, Egypt staggered on, and in the wreckage small peoples on the fringes, who had never mattered, spread the alphabet and learned to work iron. There was always a neighbour to absorb the refugees, preserve the manuscripts, supply the next ruling house, or simply go on living, untouched, on the far side of the mountains. As a result, a fall in one place was balanced by a rise in another. The Arabs translated the Greeks. The Mongols carried gunpowder west. What one people lost, another kept and passed on.
+We still have neighbours. Indeed, we have acquired a great many more of them. If the harvest fails in one valley, the next valley can send food. A ship can bring wheat from the other side of the Earth. The difficulty comes when both valleys have given up growing wheat and buy it from the same distant plain. Then the question is what happened on the plain.
 
-A system that covers the whole planet has no neighbour, and so its troubles have nowhere else to go. If its climate shifts, it shifts for everyone. A new disease can spread around the world within weeks. A war between the great powers would darken the sky over countries that took no part. There are no barbarians beyond the frontier waiting to take over the estate, because there is no frontier.
+In January 2020 a virologist in Shanghai was sitting in an aircraft when he agreed to release the genetic code of a new virus. Within an hour it was available to every laboratory in the world. The virus could travel as fast as a passenger in an aeroplane. What one man had learned about it could travel much faster.
+
+There is one limit to what even the most helpful neighbour can do. He can lend us a laboratory or sell us his wheat. He cannot lend us another atmosphere. He is breathing ours.
 
 ## A species that can count
 
-Against that, no earlier empire could see itself. The Maya kings had no way of knowing that a century of droughts was beginning, and went on raising temples as the reservoirs dried. Roman emperors watched their coins lose value for two centuries and blamed the greed of shopkeepers. The first Europeans in the Americas saw the people around them dying and thought that it was the will of God. They had no idea that they had brought the cause in their own breath.
+We can, however, measure what is happening to that atmosphere. The Maya kings had no way of knowing that a century of droughts was beginning, and went on raising temples as the reservoirs dried. Roman emperors watched their coins lose value for two centuries and blamed the greed of shopkeepers. The first Europeans in the Americas saw the people around them dying and thought that it was the will of God. They had no idea that they had brought the cause in their own breath.
 
 ![A tall slab of limestone carved in low relief with a standing figure in an elaborate headdress and necklaces, with columns of glyphs beside him, lit against a dark background](images/stela.jpg)
 *Stela 51 from Calakmul, a Maya city in southern Mexico, carved with a figure of a ruler. It is now in the National Museum of Anthropology in Mexico City. Photo: Gary Todd, CC0.*
@@ -142,7 +144,7 @@ None of that was inevitable. Each of those things was done by people who saw a d
 
 ## What a fall would look like
 
-How the present order might end is a matter of guesswork. There are fast ways for it to end, and they are the ones that people think of first. A nuclear war between the largest powers could do it in an afternoon. A disease made in a laboratory, with the reach of influenza and the deadliness of something far worse, could do it in a season. Either is possible. Neither is likely in any given year, and the years add up. Run every year, even a small risk mounts up.
+How the present order might end is a matter of guesswork. There are fast ways for it to end, and they are the ones that people think of first. A nuclear war between the largest powers could do it in an afternoon. A disease made in a laboratory, with the reach of influenza and the deadliness of something far worse, could do it in a season. Either is possible. A small risk, run year after year, mounts up.
 
 There is also a slow way, which is how it has usually happened before. A civilisation does not have to be destroyed. It only has to lose the ability to do complicated things together. Complicated things need many people, in many places, each doing their part.
 
@@ -155,8 +157,20 @@ Nothing dramatic had happened in most of those places. Instead, the ships had st
 
 A modern version would look like that, at a larger scale. Trade would shrink behind borders. The long chains of supply would shorten and then break. At the same time, people would stop believing what experts, governments and one another said. Regions would look to themselves. Each step would make the next one easier. Things that had been routine, a vaccine, a microchip, a forecast, would become difficult and then rare. It would not feel like the end of the world to those living through it. It would feel like things getting a little worse each year, for reasons that were always somebody else's fault.
 
-There is a third possibility, which is that the present order ends by turning into something else, as the world of hunters turned into the world of farmers. The machines that have begun to write and reason may be the start of a change of that size. If so, the order would not so much fall as become unrecognisable. Nobody alive can say.
+## The first harvest
 
-The outcome, however, is not fixed. The four things that have ended empires are all, this time, within human power to affect. The money is a matter of how the proceeds are shared. The belief is a matter of whether people have reason to trust one another. The ground underfoot can be measured and, at a cost, repaired. And no rival waits beyond the frontier, because there is no frontier. Short of a rock from space, whatever ends this empire will have been done by its own people.
+There is a third possibility. Imagine asking one of the first farmers in the hills of the Middle East how long his way of life had left to run.
+
+He might have been quite gloomy about it. The game was getting scarce, the village was crowded and he had to walk further every year to find firewood. His grandfather could remember a time when a family that fell out with its neighbours packed up and went elsewhere. Try doing that with a field of half-ripe barley.
+
+He would have been right about a good deal of what was coming to an end. Yet what he did each year, when he put aside a little of the harvest to sow again, was still going to be done in much the same way ten thousand years later. He was living at the very beginning of the age of farming.
+
+We have no more idea than he had which of the ordinary things we do will look important ten thousand years from now. Consider the man on the aeroplane in Shanghai. He agreed to let strangers all over the world read what his laboratory had found. Within days people he had never met were at work on a vaccine. How old is a civilisation in which that is an ordinary thing to do?
+
+Perhaps our descendants will date the beginning of their world from the time human beings first learnt to put the knowledge of the whole species to work on a single problem. Perhaps they will date it from the time we began to share the work of thinking with machines. Either change could leave them as little inclined to live as we do as most of us are to go back to hunting for our dinner.
+
+Of the four old dangers, one has disappeared. No rival waits beyond the frontier, because there is no frontier. The other three are familiar enough. Who gets a share of what we make together? What reason do we give one another to trust us? What are we doing to the ground under our feet? A farmer beside the Nile would have understood all three questions. What might astonish him is that to answer the third he would have to know what people were burning on the other side of the Earth.
 
 At the beginning there was an odd, weak ape with a talent for cooperating with strangers by believing the same stories. Once it had settled down and built cities, it started keeping records: a clay tablet, a count of barley, a clerk's name. It is the only animal that has ever written down what happened to it. Every empire in that record ended. This is the first one that has been able to read the whole of it.
+
+What it cannot tell, even now, is whether it is near the end of its own history or still somewhere near the beginning.

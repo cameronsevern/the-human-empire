@@ -2,7 +2,7 @@
 
 *The world, from 1958 to 2025*
 
-It could wreck its own civilisation, and it has had the means since the 1950s. Twelve thousand nuclear weapons remain, and the science that reads and rewrites the code of life has made it possible to build a disease. Humanity has survived so far through treaties, habits of restraint and luck. Its record of acting together against a common danger is, all the same, far better than is generally believed.
+What would it take to kill the last human being? Even a catastrophe that swept away our cities could leave people alive for generations afterwards. Whether we could wipe ourselves out is hard to say. We have had the means to wreck our civilisation since the 1950s. Twelve thousand nuclear weapons remain, and the science that reads and rewrites the code of life has made it possible to build a disease. Humanity has survived so far through treaties, habits of restraint and luck. Its record of acting together against a common danger is, all the same, far better than is generally believed.
 
 A little after midnight on 26 September 1983, a siren went off in a bunker in the forest south of Moscow. The bunker was the command post for the Soviet Union's new system of satellites, which watched the American missile fields for the flare of a launch. The satellites were there so that a launch would be seen the moment it happened, long before any warhead came into view. On the wall above the operators' desks, a red panel lit up with a single word: START.
 

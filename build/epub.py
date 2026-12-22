@@ -86,10 +86,9 @@ docs.append(("title.xhtml", TITLE, page(TITLE,
     f'<div class="titlepage"><h1>{TITLE}</h1><p>{html.escape(subtitle)}</p>'
     f'<p>{AUTHOR}</p><p><em>Draft of {datetime.date.today():%-d %B %Y}</em></p></div>')))
 
-plan = open(os.path.join(ROOT, "the_human_empire.md")).read()
-preface = re.search(r'## Preface\n(.*?)\n## ', plan, re.S).group(1)
-# No preface for now: it will be rewritten before release.
-# docs.append(("preface.xhtml", "Preface", page("Preface", "<h1>Preface</h1>" + to_xhtml(preface, ROOT))))
+from frontmatter import opening_pages
+for slug, title, prose in opening_pages(first):
+    docs.append((slug + ".xhtml", title, page(title, "<h1>" + html.escape(title) + "</h1>" + to_xhtml(prose, ROOT))))
 
 for n in range(first, last + 1):
     folder = glob.glob(os.path.join(ROOT, "chapters", f"{n:02d}-*"))[0]

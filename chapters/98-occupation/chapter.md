@@ -1,8 +1,8 @@
-# 98. Why can't Israelis and Palestinians make peace?
+# 98. Why did the Israeli and Palestinian peace talks fail?
 
 *Israel and the Palestinian territories, from 1967 to 2007*
 
-They cannot make peace because both peoples claim the same small country, and since 1967 one of them has ruled all of it. Israel has been able to settle with neighbouring states by giving back land in return for recognition. It has not been able to settle with the Palestinians, who live on the land itself, who want the same hills and the same city, and who have no state to bargain with. More than once, when the two sides came close, men who rejected any compromise answered with murder.
+When Israel made peace with Egypt, it gave back the land it had taken from Egypt in 1967. Where would a line be drawn between Israel and a Palestinian state? By the time the two sides sat down to negotiate, Israeli families had built homes on the far side of the old line, and Palestinian families still kept the keys to houses on the Israeli side. More than once, when the two sides came close, men who rejected any compromise answered with murder.
 
 In the last week of May 1967, the people of Israel believed that they were about to be destroyed. The president of Egypt had ordered United Nations peacekeepers out of the desert between the two countries, moved a hundred thousand soldiers up to the border, and closed the sea passage to Israel's southern port. Syria was his ally, and Jordan placed its army under his command. Cairo radio promised that the Jews would be driven into the sea. In Tel Aviv, rabbis consecrated public parks as cemeteries, and thousands of graves were dug in advance. A country that small, with enemies on three sides, had no room to retreat.
 
@@ -153,7 +153,7 @@ With the talks dead, Israel began to act alone. Arafat died in 2004. The next ye
 
 The Palestinians, meanwhile, were splitting apart. In January 2006 the Palestinians held an election. Fatah, which ran the authority, had become known for corruption, and voters gave a majority of the seats to Hamas. The United States and the European governments refused to deal with a party that would not recognise Israel or give up violence. In June 2007, after months of street fighting between the two Palestinian factions, Hamas seized the whole of Gaza by force.
 
-Since then the Palestinians have had two governments, one in the West Bank that talks to Israel and one in Gaza that fires rockets at it. Gaza, a strip forty kilometres long with a million and a half people, was sealed off by Israel and Egypt. Israelis say that they left Gaza and got rockets in return. Palestinians say that they were offered a cage.
+By the summer of 2007 the Palestinians had two rival governments. Fatah controlled the Palestinian Authority in the West Bank and Hamas ruled Gaza. Gaza, a strip forty kilometres long with a million and a half people, was sealed off by Israel and Egypt. Israelis say that they left Gaza and got rockets in return. Palestinians say that they were offered a cage.
 
 ## Four questions
 
@@ -171,3 +171,5 @@ The fourth is Jerusalem. On a platform of thirty-seven acres in its south-easter
 *The Dome of the Rock above the Western Wall in Jerusalem, photographed in 1992. Photo: Duncan Harris, CC BY 2.0.*
 
 The uneasy rule for that platform goes back to the days just after the war. On the morning in June 1967 when the paratroopers took the Old City, one of them climbed the golden dome and hoisted an Israeli flag. The defence minister, watching through binoculars from a hill across the valley, ordered it taken down at once. Ten days later he sat on the carpet of the mosque with its Muslim guardians and told them that they would go on running the platform as before. Jews could visit, and would pray at the wall below. That arrangement, made in an afternoon, has been strained many times and has never been replaced. Each side fears what would happen if the other tried to change it.
+
+*The story of Gaza continues in chapter 105, under “Back to Gaza”.*

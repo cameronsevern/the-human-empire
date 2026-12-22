@@ -2,20 +2,18 @@
 
 *Africa, Australia and the Nile, from before our species to about 10,000 years ago*
 
-Yes, as far back as we can see. However, for most of our history a war was a night raid by a handful of men, not a battle between armies.
+A stone blade lodged in a man's skull tells us that somebody struck him. How do we tell whether he died in a war?
 
-One of the oldest wars that we can look at closely took place about ten thousand years ago. A band of people was camped beside a lagoon on the western shore of Lake Turkana, in what is now Kenya. It was good country then, green and full of game, with fish in the shallows. Among the people in the camp were men, women and children. One of the women was in the last months of pregnancy.
-
-Another group of people came to the lagoon and slaughtered them. The remains of at least twenty-seven have been found.
+Consider a place called Nataruk, on the western side of Lake Turkana in Kenya. About ten thousand years ago there was a lagoon there, with fish in the shallows and game on the shore. In the mud of the old lagoon archaeologists found the remains of at least twenty-seven people, among them children and a woman in the last months of pregnancy.
 
 ![A map of northern Kenya with Nataruk marked a short way west of the southern end of Lake Turkana](images/map_nataruk.png)
 *Nataruk, in the north of Kenya. Today it lies about thirty kilometres from Lake Turkana. Ten thousand years ago the lake was larger, and the site was a lagoon on its shore. Map: drawn for this book; coastlines and rivers from Natural Earth, public domain.*
 
-We know how they died, because the bodies were never buried. They fell into the water or at its edge, and the mud closed over them and kept them as they lay. One man has the tip of a stone blade still stuck in his skull. Others have skulls caved in by clubs, and broken hands, knees and ribs. The pregnant woman was found with her wrists crossed, as if they had been tied.
+One man still had the tip of a stone blade in his skull. Others had broken bones. The pregnant woman's wrists lay crossed, as if they had been tied. The team that excavated the site thought the bodies lay where they had fallen, at the water's edge. On that reading, a band of hunters had been surprised and killed together.
 
-We can also say something about who did it. The blade in the man's skull is made of obsidian, a black volcanic glass that is rare on that shore. So the killers probably did not live nearby. They had walked in from somewhere else, carrying clubs and arrows, and they killed women and children as well as men.
+Other researchers looking at the same evidence saw possible burials. They also questioned how many of the skulls had been broken by blows while their owners were alive. It matters a great deal whether the dead were brought to the lagoon one at a time over many years or fell there in a single morning.
 
-That is not a quarrel that got out of hand. A quarrel does not bring its weapons from a distance, and it does not finish off the children. This was a small war. And it was fought by people who had never seen a farm, a town or a king.
+To recognise a raid we need some way of putting the victims together in time. In the valley of the Nile, a group of people left us evidence of something harder still to explain away. They had survived earlier attacks.
 
 ## Older than us
 
@@ -25,7 +23,7 @@ In the first picture, early humans were brutes. In 1651 an English philosopher w
 
 Neither man had spent a day among hunters. Nevertheless, the argument between them has gone on ever since, and most people still carry one picture or the other in their heads.
 
-Both pictures are wrong. The lagoon in Kenya shows that the gentle picture cannot be right. To see what is wrong with the brutal one, and to find out how deep the roots of war really go, we have to look further back than any human camp.
+To see how much truth there is in either picture, we have to look further back than any human camp.
 
 In 1960 a young Englishwoman named Jane Goodall went to live among the wild chimpanzees of Gombe, a strip of forest on the shore of Lake Tanganyika. For fourteen years she watched one community of them. She saw them make tools, embrace, tickle their children and grieve for their dead. She came to think that they were, by and large, rather nicer than we are.
 
@@ -127,7 +125,7 @@ Even the gentlest of them were not gentle by our standards. The Ju/'hoansi were 
 
 ## Room to walk away
 
-All of this makes the hunting life sound like one long bloodbath, and it was not. Something held the violence within limits. A band of hunters might lose a man now and then. However, it was seldom wiped out, and what happened at the lagoon in Kenya was rare.
+All of this makes the hunting life sound like one long bloodbath, and it was not. Something held the violence within limits. A band of hunters might lose a man now and then. However, it was seldom wiped out, and a massacre of the kind proposed for Nataruk was rare.
 
 To begin with, there was little to steal. A raiding party that overran a hunters' camp won a few spears, some skins and whatever meat was on the fire. Nobody owned a herd or a storehouse. Killing was dangerous work even when it was done at dawn, and it brought the winners almost nothing they could eat. So there was seldom much reason to try.
 
@@ -155,7 +153,7 @@ We can see what happens then at a low hill called Jebel Sahaba, on the east bank
 
 About two thirds of those studied had been wounded. Sharp flakes of stone, the tips and barbs of arrows and light spears, lay among the bones, and in some cases were stuck in them. The wounded include men, women and children alike.
 
-One detail shows that this was not a single massacre like the one at the lagoon. Many of the dead carry old wounds that had healed and fresh ones that had not. So these people were not killed in one terrible day. They were attacked, recovered, and were attacked again. They lived with war for years on end.
+Here we can answer the question that was so difficult at the lagoon. Many of the dead carry old wounds that had healed and fresh ones that had not. So these people were not killed in one terrible day. They were attacked, recovered, and were attacked again. They lived with war for years on end.
 
 ![A plan of a cemetery with dozens of numbered graves, most of them marked with coloured dots](images/jebel-sahaba-site117-plan.jpg)
 *The cemetery at Jebel Sahaba. Each coloured dot marks a skeleton with wounds. Plan: Crevecoeur and others, 2021, CC BY 4.0.*
@@ -173,6 +171,6 @@ When Europeans arrived, they found villages behind wooden stockades, warriors in
 ![A suit of armour made of wooden slats bound with cord, topped by a carved wooden helmet](images/tlingit-armor-helmet.jpg)
 *Wooden armour and helmet made by the Tlingit of Alaska. Photo: Daderot, public domain.*
 
-Neither of these peoples lived by farming, and neither had a king. So war on that scale does not come from farming, or kings, or some poison in the blood. It comes from a pile of food that cannot be moved, and a crowd of neighbours who know where it is.
+We cannot say whether humans have always fought wars. We can say that people who lived by hunting and fishing had reasons to fight long before there were farms to defend. One was a pile of food that could not be moved, and a crowd of neighbours who knew where it was.
 
 For three hundred thousand years, most humans could answer a threat by walking away from it. That freedom was about to end. In the hills of the Middle East, people had already begun to plant the wild grain they had once only gathered. A field cannot be carried on the back, and neither can a year's harvest. Whoever planted one had a reason to stay beside it, and to fight for it.

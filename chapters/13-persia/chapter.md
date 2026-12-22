@@ -2,13 +2,13 @@
 
 *Iran and the lands from Egypt to India, from about 2,575 years ago to about 2,450 years ago*
 
-Cheaply. The Persian kings left most of their subjects under their own leaders, gods and customs, asked them for tribute and soldiers, and tied the whole together with roads, sealed letters and one language for office work.
+Cheaply, from the king's point of view. The Persian kings left most of their subjects under their own leaders, gods and customs, asked them for tribute and soldiers, and tied the whole together with roads, sealed letters and one language for office work.
 
 Late in a year about 2,520 years ago, a man named Dauma stopped at a storehouse in the hills of south-western Iran. He was drawing rations for a party of thirty-five: twenty-three men and twelve servant boys. They had set out from Sardis, a city near the Aegean coast of Turkey, and they were bound for Persepolis, the new palace city of the Persian king. The whole journey was close to three thousand kilometres.
 
 The storekeeper gave them flour: about a litre and a half for each man and a litre for each boy. A clerk recorded the issue on a lump of damp clay, small enough to close a hand around. He noted that Dauma carried a sealed document from Artaphernes, who was the king's brother and governed at Sardis. Then seals were pressed into the clay, and the party went on its way.
 
-Dauma did not pay for the flour. Carved stone seals had stood in for their owners on the plain of Iraq for three thousand years, on storeroom doors and on contracts, and this one was doing the same work over a far greater distance. The governor whose seal Dauma carried was some two and a half thousand kilometres away. Nevertheless, the mark of it was enough to feed thirty-five people, and it would feed them again at the next storehouse down the road.
+Dauma did not pay for the flour. Somebody in the hills had grown the grain and somebody had ground it. To the villages that kept the storehouses full, the king's road was an expense. Carved stone seals had stood in for their owners on the plain of Iraq for three thousand years, on storeroom doors and on contracts, and this one was doing the same work over a far greater distance. The governor whose seal Dauma carried was some two and a half thousand kilometres away. Nevertheless, the mark of it was enough to feed thirty-five people, and it would feed them again at the next storehouse down the road.
 
 We know about Dauma's flour because the clerk's tablet was sent on to the accountants at Persepolis, and there it stayed. In 1933, archaeologists from the University of Chicago were working at the fortification wall on the edge of the palace terrace when they broke into two small rooms packed with clay tablets. There were tens of thousands of them, whole and broken. They cover sixteen years in the reign of a king named Darius, and almost every one of them is about food.
 

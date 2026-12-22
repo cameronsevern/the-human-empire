@@ -2,8 +2,6 @@
 
 *Europe, from 1871 to the end of 1914*
 
-The war started because the great powers of Europe had bound themselves into two armed camps, and the strongest of them had a war plan that worked only if it struck first. When a young Serb nationalist shot the heir to the throne of Austria, the governments of Austria and Germany decided to risk a great war in order to crush Serbia, and the government of Russia decided to risk one in order to protect it. Each side expected the other to back down. Five weeks later, all of them were at war.
-
 On the morning of 28 June 1914, the Archduke Franz Ferdinand, heir to the empire of Austria-Hungary, drove into the Bosnian city of Sarajevo in an open car with his wife Sophie beside him. It was a Sunday, three days short of their wedding anniversary. Six young men were waiting along the route with bombs and pistols.
 
 The first two lost their nerve as the car went by. The third threw his bomb. It bounced off the folded roof of the archduke's car and blew up under the car behind, wounding two officers. The thrower then tried to make sure that he would not be taken alive. He swallowed a capsule of poison, but the poison was old and only made him sick. Next he jumped into the river, which at that season was a few centimetres deep. The police pulled him out.

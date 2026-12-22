@@ -4,7 +4,7 @@ This is how every chapter of *The Human Empire* is written. The reader is a curi
 
 ## The voice
 
-- **Say the idea, then show it.** State the point outright in a short sentence. Then make it stick with one concrete case: a person, a machine, a day, an object.
+- **Give the reader a question to carry.** Often a short answer makes the question more interesting. Sometimes a scene does that work better. Let the puzzle stay open through the scene, then explain it. Read each opening straight after the previous ending.
 - **Tell a story.** A chapter follows a few people and things through time. The explanation arrives through what happened to them. It is not a case built point by point, and it is not a survey of everything known.
 - **Be a narrator with a view.** Say what was strange, what was foolish, what was cruel, what worked. Dry humour is welcome. Outrage and sermonising are not.
 - **Compare to things the reader knows.** Sizes, costs and speeds are set beside something familiar today.
